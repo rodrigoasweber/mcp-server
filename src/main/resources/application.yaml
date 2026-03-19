@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: mcp
+
+mcp:
+  transport: http
+  adr:
+    directory: adrs
